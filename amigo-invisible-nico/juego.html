@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafío Navideño | Para Nico Casas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="game-page">
+  <canvas id="snowCanvas"></canvas>
+
+  <!-- Botones superiores -->
+  <header class="topbar">
+    <div class="brand">🎅 Amigo Invisible • <span>Edición Xeneize</span></div>
+    <div class="topbar-actions">
+      <button id="logoutBtn" class="btn-outline">Salir</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>¡Bienvenido al desafío, <span class="gold">Nico</span>!</h1>
+      <p>
+        Resolvé los <strong>5 acertijos</strong> a medida que se habilitan cada día para abrir el baúl de pistas y descubrir quién te regala esta Navidad.
+      </p>
+      <div class="progress-wrapper">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <span class="progress-text" id="progressText">0 de 5 pistas desbloqueadas</span>
+    </section>
+
+    <div class="grid-layout">
+      <!-- Columna de acertijos -->
+      <section class="puzzles-section" id="puzzlesContainer"></section>
+
+      <!-- Columna del baúl de pistas -->
+      <aside class="clues-panel">
+        <h2>🎁 Baúl de Pistas</h2>
+        <p class="clues-subtitle">Cada acertijo correcto revela un detalle sobre tu Amigo Invisible.</p>
+        <div id="cluesContainer" class="clues-list"></div>
+
+        <div id="finalMessageBox" class="final-box hidden">
+          <h3>🎄 ¡Lo lograste, crack!</h3>
+          <p id="finalMessageText"></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Modal Secreto de Organizador -->
+  <div id="adminModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>✨ Panel Secreto del Organizador</h3>
+        <button id="closeAdminBtn" class="close-btn">&times;</button>
+      </div>
+      <p class="modal-desc">Personalizá las pistas sutiles sobre vos o el mensaje final. Se guardan en este navegador.</p>
+      <div id="adminFields"></div>
+      <div class="modal-footer">
+        <button id="saveAdminBtn" class="btn-primary">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>

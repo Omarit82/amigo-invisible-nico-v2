@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acceso Secreto | Amigo Invisible de Nico</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="login-page">
+  <canvas id="snowCanvas"></canvas>
+
+  <main class="login-container">
+    <div class="login-card">
+      <div class="badge-top">🎄 Misión Secreta Navideña 2026</div>
+      <h1>¡Hola, <span class="gold">Nico
+
+      </span>!</h1>
+      <p class="subtitle">
+        Tu Amigo Invisible preparó una serie de acertijos para vos.<br />
+        Ingresá la palabra secreta para desbloquear el desafío.
+      </p>
+
+      <form id="loginForm" autocomplete="off">
+        <label for="passwordInput" class="input-label">Contraseña secreta</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="passwordInput"
+            placeholder="Escribí la clave..."
+            required
+          />
+          <button type="button" id="togglePass" class="toggle-pass" title="Mostrar/ocultar">
+            👁️
+          </button>
+        </div>
+
+        <button type="submit" class="btn-primary">Entrar al desafío 🎁</button>
+      </form>
+
+      <div id="errorMessage" class="error-msg" aria-live="polite"></div>
+
+      <div class="hint-box">
+        <strong>💡 Pista sutil:</strong> Es el mejor regalo que te trajo este año, 
+        la nueva integrante que hoy te roba todas las sonrisas y los desvelos.
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
