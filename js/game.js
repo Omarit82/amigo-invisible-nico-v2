@@ -26,7 +26,7 @@ const DEFAULT_DATA = {
       id: 3,
       title: "3. El Mejor Regalo del Año",
       question: "Ordená estas letras para formar el nombre que iluminó todo este año: A - T - A - C - L - I - N - A",
-      answers: ["catalina"],
+      answers: ["catalina","Catalina","CATALINA"],
       clue: "Pista #3: Compartimos signo zodiacal",
       unlockDate: "2026-12-23T00:00:00",
       unlockLabel: "23 de diciembre"
@@ -44,7 +44,7 @@ const DEFAULT_DATA = {
       id: 5,
       title: "5. La Llave Final",
       question: "Es mi prima, es tu pareja y seguramente la que mejor te conoce en la mesa navideña. ¿Quién es?",
-      answers: ["julia"],
+      answers: ["julia","Julia","JULIA"],
       clue: "Pista #5: A diferencia tuya, todavia no tengo hijes",
       unlockDate: "2026-12-24T18:00:00",//
       unlockLabel: "24 de diciembre a las 18:00hs"
