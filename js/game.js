@@ -19,8 +19,8 @@ const DEFAULT_DATA = {
       question: "Para que la carnada llegue bien al fondo y no se la lleve la corriente, ¿qué accesorio pesado usás en la línea de pesca?",
       answers: ["plomada", "la plomada"],
       clue: "Pista #2: Soy parte de la misma generación que Julia y vos",
-      unlockDate: "2026-12-21T00:00:00",
-      unlockLabel: "21 de diciembre"
+      unlockDate: "2026-12-22T00:00:00",
+      unlockLabel: "22 de diciembre"
     },
     {
       id: 3,
@@ -28,8 +28,8 @@ const DEFAULT_DATA = {
       question: "Ordená estas letras para formar el nombre que iluminó todo este año: A - T - A - C - L - I - N - A",
       answers: ["catalina"],
       clue: "Pista #3: Compartimos signo zodiacal",
-      unlockDate: "2026-12-22T00:00:00",
-      unlockLabel: "22 de diciembre"
+      unlockDate: "2026-12-23T00:00:00",
+      unlockLabel: "23 de diciembre"
     },
     {
       id: 4,
@@ -37,8 +37,8 @@ const DEFAULT_DATA = {
       question: "Si tenés 3 copas de sidra, sumás 4 garrapiñadas y agregás 5 pan dulces, ¿qué número súper xeneize te da en total?",
       answers: ["12", "doce"],
       clue: "Pista #4: Tengo un vínculo sanguíneo con tu pareja.",
-      unlockDate: "2026-12-23T00:00:00",
-      unlockLabel: "23 de diciembre"
+      unlockDate: "2026-12-24T00:00:00",
+      unlockLabel: "24 de diciembre"
     },
     {
       id: 5,
@@ -46,8 +46,8 @@ const DEFAULT_DATA = {
       question: "Es mi prima, es tu pareja y seguramente la que mejor te conoce en la mesa navideña. ¿Quién es?",
       answers: ["julia"],
       clue: "Pista #5: A diferencia tuya, todavia no tengo hijes",
-      unlockDate: "2026-12-24T00:00:00",//
-      unlockLabel: "24 de diciembre"
+      unlockDate: "2026-12-24T18:00:00",//
+      unlockLabel: "24 de diciembre a las 18:00hs"
     }
   ],
   finalMessage: "¡Felicidades, Nico! Ya tenés todas las pistas sobre la mesa. Ahora a esperar el brindis de Nochebuena para descubrir quién se esconde detrás de este regalo. ¡Feliz Navidad para vos, Julia y la hermosa Catalina! 🎄💙💛"
